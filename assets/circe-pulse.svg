@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 44" width="100%" height="100%">
+  <rect width="1120" height="44" fill="#000000" rx="3" />
+  <line x1="16" y1="22" x2="430" y2="22" stroke="#262626" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="690" y1="22" x2="1104" y2="22" stroke="#262626" stroke-width="1" stroke-dasharray="3 3" />
+
+  <!-- Animated Neural ECG / Telemetry Pulse -->
+  <polyline fill="none" stroke="#ffffff" stroke-width="1.3"
+    points="440,22 480,22 492,10 504,34 516,6 528,36 540,14 550,22 570,22 582,12 594,32 606,22 680,22"
+    stroke-dasharray="260" stroke-dashoffset="260">
+    <animate attributeName="stroke-dashoffset" values="260;0;0;-260" keyTimes="0;0.45;0.65;1" dur="3.2s" repeatCount="indefinite" />
+  </polyline>
+
+  <text x="16" y="14" fill="#525252" font-family="ui-monospace, monospace" font-size="9">SYS.SYNC // TWIN_LINK_ESTABLISHED</text>
+  <text x="955" y="14" fill="#525252" font-family="ui-monospace, monospace" font-size="9">LATENCY: 0.48ms · OK</text>
+</svg>
